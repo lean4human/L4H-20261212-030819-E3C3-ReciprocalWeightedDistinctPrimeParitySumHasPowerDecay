@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An integral cutoff includes its endpoint. A nonintegral cutoff includes all integers through its floor. One has no prime divisors and contributes one.",
+      "clause": "weighted-sum",
+      "conclusion": "The displayed finite sum and the Lean sum assign the same sign and reciprocal weight to every summand.",
+      "definitions": "The cardinality of the finset of prime factors counts distinct prime divisors. Raising negative one to that cardinality gives the parity sign, which is divided by the real image of the integer.",
+      "dependencies": "Mathlib supplies natural floor, inclusive finite intervals, prime factor finsets, real coercions, and finite sums. The mathematical background supplies the definition of the sum.",
+      "hypotheses": "The cutoff is at least two, so the natural floor gives the ordinary integer floor and each denominator is a positive integer.",
+      "nonvacuity": "Every admitted cutoff includes the summands at one and two. The summand at a prime power uses one distinct prime divisor regardless of the power.",
+      "quantifiers": "At each admitted real cutoff the finite interval indexes every positive integer up to that cutoff exactly once.",
+      "scope_and_credit": "Sun defines the family in Theorem One dot Four, and the first estimate in Conjecture One dot One selects its distinct prime factor sum at index one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Epsilon equal to one half is admitted, and a cutoff equal to the threshold is admitted. Both cases have meaningful real powers.",
+      "clause": "domains-and-parameters",
+      "conclusion": "The binder order states a separate eventual bound for every positive real epsilon. The frozen conjecture is unconditional.",
+      "definitions": "The cutoff is a real argument of the sum. Its floor selects integer summation indices, while the estimate uses the real cutoff as its base.",
+      "dependencies": "The real ordered field supplies the domains and inequalities. Enlarging an eventual threshold to at least two preserves the meaning of the claimed estimate.",
+      "hypotheses": "Epsilon and the multiplicative constant are strictly positive. The threshold is at least two and the estimate applies at every cutoff at or above that threshold.",
+      "nonvacuity": "There are positive real choices of epsilon, including values below one half, and the interval beginning at every real threshold is unbounded.",
+      "quantifiers": "Every positive real epsilon is quantified first. The real constant and real threshold may depend on epsilon and both are chosen before quantifying over the real cutoff.",
+      "scope_and_credit": "The parameter requirement and the real asymptotic cutoff come from Sun’s first sentence and the domain of the sum in his Theorem One dot Four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The absolute value allows either sign of the partial sum. A threshold can be enlarged to absorb any finite initial range omitted by the asymptotic statement.",
+      "clause": "eventual-power-bound",
+      "conclusion": "The magnitude is at most the constant times the real cutoff raised to epsilon minus one half. This is the quantified form of the asserted big O estimate at positive infinity.",
+      "definitions": "The absolute value gives the magnitude of the sum weighted by reciprocals. Real exponentiation uses the real cutoff and the exponent epsilon minus one half.",
+      "dependencies": "The frozen proposition uses Mathlib real powers and absolute value. The convergence and logarithmic estimate cited in the paper supply background evidence.",
+      "hypotheses": "The cutoff is at least the threshold and therefore at least two, so the base of the real power is strictly positive.",
+      "nonvacuity": "For any positive epsilon below one half the right hand side tends to zero. The inequality imposes a rate of convergence on an unbounded set of cutoffs.",
+      "quantifiers": "For each positive real epsilon, a single positive real constant and threshold must work at every real cutoff from the threshold onward.",
+      "scope_and_credit": "Sun posed this rate conjecture. As reported by Sun, van de Lune and Dressler obtained convergence to zero, and Sun’s Theorem One dot Four supplies logarithmic control.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9960c3ba14b74e07232889a326e43a6b23045c0f45b259bde522b4a9431678d9",
+  "repository": "lean4human/L4H-20261212-030819-E3C3-ReciprocalWeightedDistinctPrimeParitySumHasPowerDecay",
+  "reviewer_operation": "site-review-mT5YVZzyGU4p1La_HvcWNVpoH92ckDh3zRdwfXFE4oo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Sun’s first sentence names both reciprocal sums and asserts the same estimate for each for every positive epsilon. The first conjunct contains a complete estimate for the distinct prime factor sum. Theorem One dot Four on page five gives the sum and its real cutoff domain. The frozen definition and explicit bound keep the sign, reciprocal weight, domain, parameter order, and asymptotic direction. The companion estimate counts prime factors with multiplicity and the next sentence makes a separate claim about a signed power sum.",
+  "source_digest": "e9fbb3580cb8f51c36301d44f8e29a524c184f2250adeccd82fa64d728b9094c",
+  "target_id": "proposition"
+}

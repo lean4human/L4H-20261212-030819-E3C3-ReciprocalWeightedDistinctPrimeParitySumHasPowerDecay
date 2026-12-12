@@ -24,6 +24,30 @@
           "value": "这一猜想要求确定不同素因子数为偶数与为奇数的整数，其倒数贡献相互抵消后，加权和趋于零的速度。"
         }
       },
+      "review": {
+        "boundary_cases": "One contributes one, integer cutoffs include their endpoint, and real cutoffs include every positive integer through their floor. The eventual bound includes the threshold itself.",
+        "correspondence": {
+          "conclusion": "For every positive value of the parameter, a positive constant eventually bounds the magnitude by the corresponding power of the real cutoff.",
+          "correspondence": "Natural floor gives the inclusive upper summation index, prime factor finset cardinality gives the distinct divisor count, and the explicit eventual real power inequality expresses the original big O estimate.",
+          "definitions": "The sum uses all positive integers up to the real cutoff, with reciprocal weights and signs given by the parity of the number of distinct prime divisors.",
+          "hypotheses": "The real parameter is positive. The real cutoff lies at or above a real threshold of at least two, as permitted by the asymptotic formulation.",
+          "reviewer": "site-review-mT5YVZzyGU4p1La_HvcWNVpoH92ckDh3zRdwfXFE4oo",
+          "scope": "The distinct prime factor assertion is one conjunct of the first sentence. The estimate counting prime factors with multiplicity and the strict linear bound in the next sentence are independently stated claims.",
+          "source_statement": "Page six of the thirteenth arXiv version states the proposed power decay estimate for each of two reciprocal sums. This entry captures the asserted estimate for the distinct prime factor sum."
+        },
+        "dependencies": "The frozen target imports Mathlib for arithmetic, finite sums, floor, and prime factors. The historical results on convergence and logarithmic bounds supply context for the conjecture.",
+        "domains": "The parameter, multiplicative constant, threshold, cutoff, and values of the summands are real. The finite summation indices are positive natural numbers.",
+        "evidence": {
+          "audit_sha256": "4094fa782515d03a1f54c2dfed94024c378446aaf20e2f02c5b7d368bb87be73",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9960c3ba14b74e07232889a326e43a6b23045c0f45b259bde522b4a9431678d9"
+        },
+        "nonvacuity": "Positive parameters below one half occur in the universal quantifier. For each threshold there are arbitrarily large real cutoffs, on which the right hand side for such parameters tends to zero.",
+        "preparer": "site-publication-99928d1c0e664f8f8a064518b4897593bb60a821",
+        "reviewer": "site-review-mT5YVZzyGU4p1La_HvcWNVpoH92ckDh3zRdwfXFE4oo",
+        "source_sha256": "e9fbb3580cb8f51c36301d44f8e29a524c184f2250adeccd82fa64d728b9094c",
+        "target_digest": "75023d67a7e65b450d1fac59a8e891d30521b3592920fb62b373df659365d1ed"
+      },
       "source": {
         "authors": [
           "Zhi-Wei Sun"
@@ -34,7 +58,7 @@
         "revision": "99928d1c0e664f8f8a064518b4897593bb60a821",
         "sha256": "e9fbb3580cb8f51c36301d44f8e29a524c184f2250adeccd82fa64d728b9094c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "75023d67a7e65b450d1fac59a8e891d30521b3592920fb62b373df659365d1ed"
     }
   }
