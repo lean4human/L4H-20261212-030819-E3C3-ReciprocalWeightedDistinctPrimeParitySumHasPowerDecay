@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-030819-E3C3-ReciprocalWeightedDistinctPrimeParitySumHasPowerDecay",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Define\n$$\nV_1(x)=\\sum_{1\\le n\\le x}\\frac{(-1)^{\\omega(n)}}{n}.\n$$\n\nSun conjectures that for every real $\\epsilon>0$,\n$$\nV_1(x)=O_{\\epsilon}\\!\\left(x^{\\epsilon-\\frac12}\\right)\\qquad(x\\to+\\infty).\n$$\n\nEquivalently, for each such $\\epsilon$, there are constants $C_{\\epsilon}>0$ and $X_{\\epsilon}\\ge 2$ such that\n$$\n\\lvert V_1(x)\\rvert\\le C_{\\epsilon}x^{\\epsilon-\\frac12}\\qquad\\text{for all }x\\ge X_{\\epsilon}.\n$$",
+          "title": "Sun’s conjecture on the decay of the reciprocal-weighted distinct-prime-factor parity sum",
+          "value": "The conjecture asks how quickly cancellation between integers with even and odd numbers of distinct prime divisors drives the reciprocal-weighted sum to zero."
+        },
+        "zh": {
+          "statement": "定义\n$$\nV_1(x)=\\sum_{1\\le n\\le x}\\frac{(-1)^{\\omega(n)}}{n}.\n$$\n\n孙智伟猜想，对每个实数 $\\epsilon>0$，有\n$$\nV_1(x)=O_{\\epsilon}\\!\\left(x^{\\epsilon-\\frac12}\\right)\\qquad(x\\to+\\infty).\n$$\n\n等价地，对每个这样的 $\\epsilon$，存在常数 $C_{\\epsilon}>0$ 和 $X_{\\epsilon}\\ge 2$，使得\n$$\n\\lvert V_1(x)\\rvert\\le C_{\\epsilon}x^{\\epsilon-\\frac12}\\qquad(x\\ge X_{\\epsilon}).\n$$",
+          "title": "孙智伟关于不同素因子数奇偶符号倒数加权和衰减速度的猜想",
+          "value": "这一猜想要求确定不同素因子数为偶数与为奇数的整数，其倒数贡献相互抵消后，加权和趋于零的速度。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Page six, the distinct-prime-factor estimate in the first clause of Conjecture One dot One. The weighted sum is defined in Theorem One dot Four on page five.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun posed the power-decay conjecture. J. van de Lune and R. E. Dressler showed that the weighted sum tends to zero, as credited by Sun. Sun’s Theorem One dot Four provides a logarithmic estimate.",
+        "revision": "99928d1c0e664f8f8a064518b4897593bb60a821",
+        "sha256": "e9fbb3580cb8f51c36301d44f8e29a524c184f2250adeccd82fa64d728b9094c"
+      },
+      "state": "preparing",
+      "target_digest": "75023d67a7e65b450d1fac59a8e891d30521b3592920fb62b373df659365d1ed"
+    }
+  }
 }
